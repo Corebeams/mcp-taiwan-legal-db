@@ -4,3 +4,6 @@ __pycache__/
 .pytest_cache/
 *.py[cod]
 *.db
+
+# 測試只在 CI（ci.yml）直接跑，不放進 image
+mcp_server/tests/
